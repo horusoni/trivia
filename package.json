@@ -1,0 +1,33 @@
+{
+  "name": "trivia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site institucional e painel administrativo da TRÍVIA",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "node server/local.js --dev",
+    "build": "vite build",
+    "start": "node server/local.js",
+    "db:init": "node scripts/init-db.js",
+    "admin:setup": "node scripts/setup-admin.js",
+    "admin:reset": "node scripts/reset-admin-password.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@vercel/functions": "^4.0.3",
+    "bcryptjs": "^3.0.3",
+    "express": "^5.3.0",
+    "gsap": "^3.15.1",
+    "helmet": "^9.0.0",
+    "mongodb": "^7.10.1",
+    "three": "^0.187.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4"
+  }
+}
